@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "nombre": "María Fernández",
+    "email": "maria.fernandez@example.com",
+    "telefono": "+51 987 654 321",
+    "empresa": "Andes Textiles",
+    "creadoEn": "2026-01-10T10:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "nombre": "Jorge Salazar",
+    "email": "jorge.salazar@example.com",
+    "telefono": "+51 999 111 222",
+    "empresa": "Rutas del Sur SAC",
+    "creadoEn": "2026-02-14T15:30:00.000Z"
+  }
+]
